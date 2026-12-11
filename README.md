@@ -1,91 +1,80 @@
 <div align="center">
 
-# Hi, I'm Esengül Dönmez 👋
+# Esengül Dönmez
 
-### Full Stack .NET Developer · End-to-End Web Applications & RESTful APIs
+**Full Stack .NET Developer**
+ASP.NET MVC · ASP.NET Web API · SQL Server · JavaScript
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=512BD4&center=true&vCenter=true&width=600&lines=From+database+to+UI+-+end-to-end+web+apps;ASP.NET+MVC+%7C+Web+API+%7C+SQL+Server;HTML+%7C+CSS+%7C+Bootstrap+%7C+JavaScript;Clean+Architecture+%26+Design+Patterns)](https://github.com/esenguldonmez1)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esenguldonmez1/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:esenguldonmez1@gmail.com)
+<a href="https://www.linkedin.com/in/esenguldonmez1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:esenguldonmez1@gmail.com"><img src="https://img.shields.io/badge/Email-esenguldonmez1%40gmail.com-555555?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+### Summary
 
-I'm a **Full Stack .NET Developer** who builds web applications end to end, from database design and backend logic to RESTful APIs and responsive user interfaces. I work mainly with **ASP.NET MVC** and **ASP.NET Web API** on the server side and **HTML, CSS, Bootstrap, JavaScript and jQuery** on the client side, turning business requirements into complete, working products.
+Full Stack .NET Developer specializing in scalable web applications, RESTful APIs and system integrations. I work across the entire stack, from database design and business logic to user-facing interfaces, with a focus on building software that is reliable, maintainable and ready for production.
 
-- 🔭 **Focus:** Scalable web applications, RESTful API design and clean, responsive UIs
-- 🗄️ **Data:** Database design, query writing and keeping data layers efficient
-- 🌱 **Currently deepening:** Clean Architecture, performance optimization and software design patterns
-- 🎯 **Goal:** Delivering reliable, maintainable, high-quality software that teams can build on with confidence
-- 🤝 **Open to:** Collaboration on backend projects and new professional opportunities
+My experience includes multi-tenant management platforms, high-volume order processing and integrations with dozens of third-party systems, delivered in sectors such as restaurant technology, delivery and logistics, and online ordering.
 
 ---
 
-## 🛠️ Tech Stack
+### Selected Projects
 
-**Frontend**
+**Hesap Kurye** | Courier and Delivery Management Platform
+A delivery management system that covers the full order lifecycle, from order intake to courier assignment and delivery tracking.
+- Role-based web panels for administrators, companies, dealers and restaurants
+- REST APIs serving web panels and mobile applications
+- Real-time courier tracking, shift management and scheduled background services
+- WhatsApp ordering channel and automated receipt printing
+- Order integrations with more than 50 POS providers
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+**Hesap Adisyon** | Restaurant Point of Sale System
+A POS solution that manages the table-to-kitchen workflow for single and multi-branch restaurants.
+- Web-based order, table and check management
+- API for the mobile waiter application
+- Centralized management for company groups and branches
+- External API enabling integration with third-party platforms
 
-**Backend & APIs**
-
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
-![Web API](https://img.shields.io/badge/Web_API-0078D4?style=flat-square&logo=dotnet&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity_Framework-68217A?style=flat-square&logo=dotnet&logoColor=white)
-
-**Databases**
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-
-**Tools**
-
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+*Both products are commercial and run in production. Their source code is proprietary.*
 
 ---
 
-## 🧭 How I Build Software
+### Integrations
 
-| Principle | In practice |
+Designed and developed an integration layer that consolidates orders from multiple external platforms into a single workflow.
+
+- **Online ordering platforms:** Yemeksepeti, Yemeksepeti Mahalle, Uber Eats Trendyol Go, Uber Eats Trendyol Market, Migros Yemek, Getir Çarşı
+- **POS systems:** Order integrations with more than 50 POS providers
+- **Delivery and logistics:** Hesap Kurye, Sarı Express
+- **Services:** Google Maps, WhatsApp, Firebase Cloud Messaging
+
+---
+
+### Technical Skills
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,js,jquery,html,css,bootstrap,firebase,git,visualstudio,postman" alt="Tech stack" />
+
+| | |
 |---|---|
-| **Clean Architecture** | Clear separation between domain, application and infrastructure layers |
-| **SOLID & Design Patterns** | Repository, Unit of Work, Dependency Injection for testable, flexible code |
-| **API Design** | RESTful conventions, consistent responses, versioning and documentation |
-| **User Experience** | Responsive, accessible interfaces with Bootstrap and clean JavaScript |
-| **Performance** | Efficient queries, caching and measuring before optimizing |
+| **Backend** | C#, ASP.NET MVC, ASP.NET Web API, Entity Framework, LINQ |
+| **Frontend** | JavaScript, jQuery, Bootstrap, HTML5, CSS3 |
+| **Database** | Microsoft SQL Server, T-SQL |
+| **Architecture** | N-Layer Architecture, Repository Pattern, RESTful API Design |
+| **Tools** | Visual Studio, Git, Postman |
 
 ---
 
-## 📊 GitHub Stats
+### Current Focus
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=esenguldonmez1&show_icons=true&hide_border=true&title_color=512BD4&icon_color=512BD4" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esenguldonmez1&layout=compact&hide_border=true&title_color=512BD4" />
-
-</div>
+Clean Architecture, performance optimization and software design patterns.
 
 ---
 
 <div align="center">
 
-### 📫 Let's connect
-
-I'm always happy to talk about .NET, full stack development or new opportunities.
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esenguldonmez1/)
+Open to new opportunities and professional connections.
+[LinkedIn](https://www.linkedin.com/in/esenguldonmez1/) · [esenguldonmez1@gmail.com](mailto:esenguldonmez1@gmail.com)
 
 </div>
